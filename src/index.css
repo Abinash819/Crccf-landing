@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0F172A] text-slate-100 selection:bg-[#B51A2B]/30 selection:text-white;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .cinematic-glow {
+    @apply relative;
+  }
+  
+  .cinematic-glow::after {
+    @apply content-[''] absolute -inset-1 bg-[#B51A2B] opacity-20 blur-xl -z-10 rounded-full;
+  }
+
+  .glass-card {
+    @apply bg-[#2F3A4F]/20 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-[#B51A2B] hover:bg-[#B51A2B]/80 text-white rounded-full font-bold transition-all duration-300 shadow-lg shadow-[#B51A2B]/20 hover:scale-105 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-transparent border border-white/20 hover:border-white/40 hover:bg-white/5 text-white rounded-full font-bold transition-all duration-300 backdrop-blur-sm hover:scale-105 active:scale-95;
+  }
+}
+
+/* Custom scrollbar for cyber theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B51A2B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFA586;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
